@@ -138,6 +138,7 @@ hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl set 5%-"))
 -- XF86AudioRaiseVolume: raise the default output by 5%, capped at 100%.
 -- XF86AudioLowerVolume: lower the default output by 5%.
 -- XF86AudioMute: toggle mute on the default output.
+-- XF86AudioMicMute and F4: toggle mute on the default input (microphone).
 -- wpctl controls WirePlumber/PipeWire: https://pipewire.pages.freedesktop.org/wireplumber/tools/wpctl.html
 -- Full keysym list (search for XF86Audio, XF86MonBrightness, etc.):
 -- https://github.com/xkbcommon/libxkbcommon/blob/master/include/xkbcommon/xkbcommon-keysyms.h
@@ -145,6 +146,12 @@ hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl set 5%-"))
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+"))
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"))
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"))
+hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"))
+hl.bind("F4", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"))
+
+-- Adjust the default microphone volume by 5%, capped at 100%.
+hl.bind("SUPER + ALT + UP", hl.dsp.exec_cmd("wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SOURCE@ 5%+"))
+hl.bind("SUPER + ALT + DOWN", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 5%-"))
 
 -- Display
 for i = 1, 9 do

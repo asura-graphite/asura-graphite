@@ -79,7 +79,8 @@ window#waybar {
 #backlight,
 #power-profiles-daemon,
 #battery,
-#pulseaudio {
+#pulseaudio,
+#pulseaudio.microphone {
     color: #b0b4ba;
 }
 
@@ -102,6 +103,10 @@ window#waybar {
 
 #pulseaudio.muted {
     color: #70757b;
+}
+
+#pulseaudio.microphone.source-muted {
+    color: #d08a8a;
 }
 
 #tray {
