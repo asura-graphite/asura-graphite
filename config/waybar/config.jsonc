@@ -15,6 +15,7 @@
 		"hyprland/language",
 		"bluetooth",
 		"pulseaudio",
+		"pulseaudio#microphone",
 		"tray",
 		"temperature",
 		"custom/notification",
@@ -65,9 +66,20 @@
 		"on-click": "blueman-manager"
 	},
 	"pulseaudio": {
-    		"format": "󰗅  VOL {volume}%",
-    		"format-muted": "MUTE",
-    		"on-click": "pavucontrol"
+		"format": "󰗅  VOL {volume}%",
+		"format-muted": "MUTE",
+		"on-click": "pavucontrol"
+	},
+	"pulseaudio#microphone": {
+		"format": "{format_source}",
+		"format-source": "󰍬  MIC {volume}%",
+		"format-source-muted": "󰍭  MIC",
+		"tooltip-format": "Microphone: {source_desc}",
+		"tooltip-format-muted": "Microphone muted",
+		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
+		"on-click-right": "pavucontrol",
+		"scroll-step": 5,
+		"target": "source"
 	},
 	"backlight": {
 		"format": "󰃠  {percent}%",
