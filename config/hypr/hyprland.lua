@@ -61,8 +61,8 @@ hl.config({
 		kb_layout = "us,latam",
 		kb_options = "grp:alt_shift_toggle",
 		follow_mouse = 1,
-		-- Optional general pointer sensitivity: negative is slower, positive faster.
-		-- sensitivity = -0.3,
+		-- Mouse/pointer sensitivity: negative is slower, positive is faster.
+		sensitivity = -0.4,
 		-- Optional touchpad settings:
 		-- touchpad = {
 		--     natural_scroll = true,

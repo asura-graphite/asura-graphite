@@ -9,6 +9,7 @@ $directory\
 $git_branch\
 $git_status\
 [](fg:#454a52 bg:#34373d)\
+$python\
 $nodejs\
 $bun\
 $rust\
@@ -112,3 +113,9 @@ Debian = "󰣚"
 Redhat = "󱄛"
 RedHatEnterprise = "󱄛"
 Pop = ""
+
+[python]
+format = '[[ $symbol ($version )(\($virtualenv\) )](fg:#d8dadd bg:#34373d)]($style)'
+version_format = 'v${raw}'
+symbol = ''
+style = "bg:#34373d"
