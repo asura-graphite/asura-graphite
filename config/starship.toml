@@ -15,7 +15,6 @@ $bun\
 $rust\
 $golang\
 $php\
-$python\
 [](fg:#34373d bg:#1b1e24)\
 $time\
 [ ](fg:#1b1e24)\
@@ -79,11 +78,6 @@ format = '[[ $symbol ($version) ](fg:#d8dadd bg:#34373d)]($style)'
 symbol = ""
 style = "bg:#34373d"
 format = '[[ $symbol ($version) ](fg:#d8dadd bg:#34373d)]($style)'
-
-[python]
-symbol = ""
-style = "bg:#34373d"
-format = '[[ /$symbol ($version)( \(venv: $virtualenv\)) ](fg:#d8dadd bg:#34373d)]($style)'
 
 [time]
 disabled = false
