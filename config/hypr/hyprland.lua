@@ -62,7 +62,7 @@ hl.config({
 		kb_options = "grp:alt_shift_toggle",
 		follow_mouse = 1,
 		-- Mouse/pointer sensitivity: negative is slower, positive is faster.
-		sensitivity = -0.4,
+		sensitivity = -0.7,
 		-- Optional touchpad settings:
 		-- touchpad = {
 		--     natural_scroll = true,
@@ -85,8 +85,9 @@ hl.window_rule({
 
 -- Hyperland | On start
 hl.on("hyprland.start", function()
-	hl.exec_cmd("waybar")
+	hl.exec_cmd("pgrep -x waybar || waybar")
 	hl.exec_cmd("swaybg -i ~/Pictures/Wallpapers/wallpaper-1.png -m fill")
+	hl.exec_cmd("pgrep -x hypridle || hypridle")
 	-- Warning: avoid duplicate starts; check `systemctl --user status swaync.service`.
 	-- SwayNC can also be activated through D-Bus, even if the service is disabled.
 	-- Enable or disable session startup with `systemctl --user enable|disable swaync.service`.

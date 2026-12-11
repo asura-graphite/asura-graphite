@@ -4,20 +4,25 @@
 	"height": 38,
 	"spacing": 6,
 	"reload_style_on_change": true,
-	"modules-left": ["hyprland/workspaces", "backlight", "power-profiles-daemon", "battery"],
+	"modules-left": [
+		"hyprland/workspaces",
+		"cpu",
+		"memory",
+		"temperature",
+		"backlight",
+		"power-profiles-daemon",
+		"battery"
+	],
 	"modules-center": [
 		"clock"
 	],
 	"modules-right": [
-		"cpu",
-		"memory",
 		"network",
 		"hyprland/language",
 		"bluetooth",
 		"pulseaudio",
 		"pulseaudio#microphone",
 		"tray",
-		"temperature",
 		"custom/notification",
 		"custom/power"
 	],
@@ -53,7 +58,8 @@
 	},
 	"hyprland/language": {
 		"format": "󰌌  {short}",
-		"tooltip-format": "{long}"
+		"tooltip-format": "{long} · Clic para cambiar",
+		"on-click": "~/.dotfiles/bin/toggle-keyboard-layout.sh"
 	},
 	"bluetooth": {
 		"format-on": "󰂯 Bluetooth",
