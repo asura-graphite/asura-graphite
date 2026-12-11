@@ -1,5 +1,10 @@
 # `bin/lid-monitor.sh`
 
+> This document describes the legacy script. Lid-switch behavior can instead
+> be configured directly in the machine-specific `monitors.local.lua`; check
+> `config/hypr/hyprland.lua` and your local monitor configuration to see which
+> implementation is active.
+
 Moves workspaces between a laptop panel and an external display when Hyprland
 reports lid-switch events. The bindings are in `config/hypr/hyprland.lua`.
 Without a local configuration file, the script does nothing.

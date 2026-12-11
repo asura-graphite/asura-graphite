@@ -95,16 +95,14 @@ hl.on("hyprland.start", function()
 	-- hl.exec_cmd("swaync")
 end)
 
--- Move workspaces between the laptop and external display when the lid changes.
-hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("~/.dotfiles/bin/lid-monitor.sh close"))
-hl.bind("switch:off:Lid Switch", hl.dsp.exec_cmd("~/.dotfiles/bin/lid-monitor.sh open"))
+-- Lid-switch behavior is configured per machine in monitors.local.lua.
 
 local mod = "SUPER"
 local magic = "CTRL + SHIFT"
 local mod_magic = "SUPER + SHIFT"
 
 -- Open Terminal
-hl.bind(magic .. " + T", hl.dsp.exec_cmd("ghostty"))
+hl.bind(magic .. " + T", hl.dsp.exec_cmd("env GTK_IM_MODULE=simple ghostty --gtk-single-instance=false"))
 
 -- Lock Screen
 hl.bind(mod .. " + L", hl.dsp.exec_cmd("hyprlock"))
